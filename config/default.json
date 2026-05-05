@@ -1,0 +1,28 @@
+{
+    "appName": "Urban Sattva Customers - Month Basket",
+    "license": "Copyright (C) Skill Works IT - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by Skill Works IT <contact@skillworksit.com>, Jan 2023",
+    "mySalt": "86cf75841318f5137097f2157d9a9ea5",
+    "mySaltLen": 32,
+    "myCity": "Hyderabad",
+    "myState": "Telangana",
+    "myCountry": "India",
+
+    "logName": "KMVCDItemsMonthBastekLogger",
+    "logFilesPath": "logs/uscditemsmonthbasket.api.log",
+    "logDtPattern": "YYMMDD",
+    "logFilesLevel": "debug",
+
+    "mobSessionExpireType": "days",
+    "mobSessionExpire": 90,
+    "webSessionExpireType": "days",
+    "webSessionExpire": 3,
+    "otpSessionExpireType": "minutes",
+    "otpSessionExpire": 10,
+
+    "pgcPercent": 3,
+
+    "collCustsItems": "uscd_items",
+    "collCustsItemsClsd": "uscd_items_clsd",
+    "collCustsMonthBaskets": "uscd_mbaskts",
+    "collCustsMonthBasketsClsd": "uscd_mbaskets_clsd"
+}
